@@ -25,6 +25,7 @@ import slitherlink from './slitherlink.md?raw'
 import ticTacToe from './tic-tac-toe.md?raw'
 import simonSays from './simon-says.md?raw'
 import bubbleShooter from './bubble-shooter.md?raw'
+import pinCircle from './pin-circle.md?raw'
 
 export const docs = [
   {
@@ -276,6 +277,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: bubbleShooter,
+  },
+  {
+    slug: 'pin-circle',
+    title: '见缝插针（Pin Circle）需求文档',
+    summary:
+      '第 29 款小游戏的需求文档：旋转圆盘底部射针，落点与已有针夹角小于 1/28 圆周即判负；每关插满目标根数过关并加速换向，盘面针永久累积；Canvas 2D 逐帧旋转、双路自动暂停、24h 进度存档、埋点统计与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: pinCircle,
   },
 ]
 

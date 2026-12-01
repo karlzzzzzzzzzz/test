@@ -346,6 +346,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-11-27', '3 min'], link: '开始弹射' },
   },
+  {
+    title: '见缝插针',
+    to: '/pin-circle',
+    keywords: ['PinCircle', '见缝插针', '旋转圆盘', '时机', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Pin Circle 见缝插针：圆盘匀速旋转，从底部射针扎进缝隙；夹角过小即碰撞，每关插满过关并加速换向',
+    dataKeywords: 'PinCircle 见缝插针 旋转圆盘 时机 街机 射针',
+    span: '3',
+    footer: { meta: ['2026-12-01', '3 min'], link: '开始插针' },
+  },
 ]
 
 const PIPELINE = [
