@@ -65,6 +65,8 @@ const SimonSays = lazy(() => import('./pages/SimonSays'))
 const BubbleShooter = lazy(() => import('./pages/BubbleShooter'))
 // 见缝插针（Canvas 2D 旋转圆盘 + 底部射针 + 夹角碰撞），按需加载（独立分包）
 const PinCircle = lazy(() => import('./pages/PinCircle'))
+// 猜数字（A/B 反馈 + 限步推理 + 本地进度存档），按需加载（独立分包）
+const BullsCows = lazy(() => import('./pages/BullsCows'))
 // 南昌旅游介绍页（图文静态页 + 图集灯箱），按需加载
 const Nanchang = lazy(() => import('./pages/Nanchang'))
 // 文档页依赖 marked 解析 markdown，按需加载
@@ -319,6 +321,14 @@ function App() {
           element={
             <Suspense fallback={pageLoading}>
               <PinCircle />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/bulls-cows"
+          element={
+            <Suspense fallback={pageLoading}>
+              <BullsCows />
             </Suspense>
           }
         />

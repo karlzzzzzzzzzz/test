@@ -356,6 +356,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-01', '3 min'], link: '开始插针' },
   },
+  {
+    title: '猜数字',
+    to: '/bulls-cows',
+    keywords: ['BullsCows', '猜数字', '推理', 'A/B 反馈', '逻辑'],
+    techTags: ['React Hooks', 'Puzzle', 'A11y'],
+    desc: 'Bulls & Cows 猜数字：4/5 位不重复数字，A 数字与位置全对、B 数字对位置错，限步内推理出谜底',
+    dataKeywords: 'BullsCows 猜数字 推理 A/B 反馈 逻辑 限步',
+    span: '3',
+    footer: { meta: ['2026-12-02', '3 min'], link: '开始推理' },
+  },
 ]
 
 const PIPELINE = [

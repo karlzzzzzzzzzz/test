@@ -26,6 +26,7 @@ import ticTacToe from './tic-tac-toe.md?raw'
 import simonSays from './simon-says.md?raw'
 import bubbleShooter from './bubble-shooter.md?raw'
 import pinCircle from './pin-circle.md?raw'
+import bullsCows from './bulls-cows.md?raw'
 
 export const docs = [
   {
@@ -287,6 +288,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: pinCircle,
+  },
+  {
+    slug: 'bulls-cows',
+    title: '猜数字（Bulls & Cows）需求文档',
+    summary:
+      '第 30 款小游戏的需求文档：4 位不重复数字推理、A 数字与位置全对 / B 数字对位置错、三档难度与限步判负、猜测历史与重复校验、键盘与 aria 无障碍、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Puzzle'],
+    readTime: '约 8 分钟',
+    content: bullsCows,
   },
 ]
 
