@@ -27,6 +27,7 @@ import simonSays from './simon-says.md?raw'
 import bubbleShooter from './bubble-shooter.md?raw'
 import pinCircle from './pin-circle.md?raw'
 import bullsCows from './bulls-cows.md?raw'
+import stickHero from './stick-hero.md?raw'
 
 export const docs = [
   {
@@ -298,6 +299,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Puzzle'],
     readTime: '约 8 分钟',
     content: bullsCows,
+  },
+  {
+    slug: 'stick-hero',
+    title: '棍子英雄（Stick Hero）需求文档',
+    summary:
+      '第 31 款小游戏的需求文档：按住蓄力让木棍生长、松手搭桥跨过缺口，尖端落在下一块平台范围内才能通行；三档难度与随得分递增的缺口曲线、完美落点 +2 分、坠落动画、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: stickHero,
   },
 ]
 

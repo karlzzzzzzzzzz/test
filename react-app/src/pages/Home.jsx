@@ -366,6 +366,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-02', '3 min'], link: '开始推理' },
   },
+  {
+    title: '棍子英雄',
+    to: '/stick-hero',
+    keywords: ['StickHero', '棍子英雄', '蓄力', '搭桥', '手感', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Stick Hero 棍子英雄：按住蓄力让木棍变长，松手搭向缺口，长度落在平台范围内才能通行，完美落点额外加分',
+    dataKeywords: 'StickHero 棍子英雄 蓄力 搭桥 手感 街机 缺口',
+    span: '3',
+    footer: { meta: ['2026-12-03', '3 min'], link: '开始蓄力' },
+  },
 ]
 
 const PIPELINE = [
