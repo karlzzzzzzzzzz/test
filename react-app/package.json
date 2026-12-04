@@ -9,6 +9,7 @@
     "lint": "oxlint",
     "test": "node --test \"src/**/*.test.js\"",
     "smoke:pages": "node scripts/page-smoke.mjs",
+    "smoke:game": "node scripts/game-smoke.mjs",
     "verify": "npm run lint && npm run test && npm run build && npm run smoke:pages",
     "audit:mobile": "node scripts/mobile-audit.mjs",
     "preview": "vite preview"
