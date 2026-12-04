@@ -376,6 +376,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-03', '3 min'], link: '开始蓄力' },
   },
+  {
+    title: '接水果',
+    to: '/fruit-catch',
+    keywords: ['FruitCatch', '接水果', '篮子', '接物', '反应', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Fruit Catch 接水果：拖动篮子接住下落水果得分、躲避炸弹，连击加成与金色水果，落速随时间递增',
+    dataKeywords: 'FruitCatch 接水果 篮子 接物 反应 街机 炸弹 连击',
+    span: '3',
+    footer: { meta: ['2026-12-04', '3 min'], link: '开始接水果' },
+  },
 ]
 
 const PIPELINE = [

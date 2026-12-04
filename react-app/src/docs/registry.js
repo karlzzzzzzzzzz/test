@@ -28,6 +28,7 @@ import bubbleShooter from './bubble-shooter.md?raw'
 import pinCircle from './pin-circle.md?raw'
 import bullsCows from './bulls-cows.md?raw'
 import stickHero from './stick-hero.md?raw'
+import fruitCatch from './fruit-catch.md?raw'
 
 export const docs = [
   {
@@ -309,6 +310,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: stickHero,
+  },
+  {
+    slug: 'fruit-catch',
+    title: '接水果（Fruit Catch）需求文档',
+    summary:
+      '第 32 款小游戏的需求文档：控制底部篮子左右移动接住下落水果、避开炸弹，落速与生成频率随时间递增；三档难度、连击倍率与金色水果、一言寄语外部 API 失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: fruitCatch,
   },
 ]
 
