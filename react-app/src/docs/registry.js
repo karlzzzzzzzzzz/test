@@ -29,6 +29,7 @@ import pinCircle from './pin-circle.md?raw'
 import bullsCows from './bulls-cows.md?raw'
 import stickHero from './stick-hero.md?raw'
 import fruitCatch from './fruit-catch.md?raw'
+import skyDodge from './sky-dodge.md?raw'
 
 export const docs = [
   {
@@ -320,6 +321,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: fruitCatch,
+  },
+  {
+    slug: 'sky-dodge',
+    title: '飞行躲避（Sky Dodge）需求文档',
+    summary:
+      '第 33 款小游戏的需求文档：操控底部飞船左右穿梭躲避下落陨石，拾取护盾抵挡一次撞击并进入无敌帧；生存计分与随时间递增的陨石速度/密度、三档难度、一言寄语外部 API 失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: skyDodge,
   },
 ]
 

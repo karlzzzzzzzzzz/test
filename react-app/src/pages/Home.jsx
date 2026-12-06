@@ -386,6 +386,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-04', '3 min'], link: '开始接水果' },
   },
+  {
+    title: '飞行躲避',
+    to: '/sky-dodge',
+    keywords: ['SkyDodge', '飞行躲避', '飞船', '陨石', '躲避', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Sky Dodge 飞行躲避：操控飞船左右穿梭躲开下落陨石，拾取护盾抵挡撞击，生存越久速度越快，考验反应与走位',
+    dataKeywords: 'SkyDodge 飞行躲避 飞船 陨石 躲避 护盾 生存 街机',
+    span: '3',
+    footer: { meta: ['2026-12-06', '3 min'], link: '开始躲避' },
+  },
 ]
 
 const PIPELINE = [

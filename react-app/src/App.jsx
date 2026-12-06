@@ -70,6 +70,8 @@ const BullsCows = lazy(() => import('./pages/BullsCows'))
 // 棍子英雄（按住蓄力 + 松手搭桥 + Canvas 2D），按需加载（独立分包）
 const StickHero = lazy(() => import('./pages/StickHero'))
 const FruitCatch = lazy(() => import('./pages/FruitCatch'))
+// 飞行躲避（Canvas 2D 陨石下落 + 护盾拾取 + 生存计分），按需加载（独立分包）
+const SkyDodge = lazy(() => import('./pages/SkyDodge'))
 // 南昌旅游介绍页（图文静态页 + 图集灯箱），按需加载
 const Nanchang = lazy(() => import('./pages/Nanchang'))
 // 文档页依赖 marked 解析 markdown，按需加载
@@ -348,6 +350,14 @@ function App() {
           element={
             <Suspense fallback={pageLoading}>
               <FruitCatch />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/sky-dodge"
+          element={
+            <Suspense fallback={pageLoading}>
+              <SkyDodge />
             </Suspense>
           }
         />
