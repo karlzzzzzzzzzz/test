@@ -396,6 +396,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-06', '3 min'], link: '开始躲避' },
   },
+  {
+    title: '层叠塔',
+    to: '/stack-tower',
+    keywords: ['StackTower', '层叠塔', '堆叠', '落下', '裁切', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Stack Tower 层叠塔：方块左右摆动，点击落下堆叠，未对齐部分被裁切，越叠越高、越快，考验时机与精度',
+    dataKeywords: 'StackTower 层叠塔 堆叠 落下 裁切 完美 连击 街机',
+    span: '3',
+    footer: { meta: ['2026-12-07', '3 min'], link: '开始堆叠' },
+  },
 ]
 
 const PIPELINE = [

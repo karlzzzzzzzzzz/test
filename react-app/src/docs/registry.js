@@ -30,6 +30,7 @@ import bullsCows from './bulls-cows.md?raw'
 import stickHero from './stick-hero.md?raw'
 import fruitCatch from './fruit-catch.md?raw'
 import skyDodge from './sky-dodge.md?raw'
+import stackTower from './stack-tower.md?raw'
 
 export const docs = [
   {
@@ -331,6 +332,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: skyDodge,
+  },
+  {
+    slug: 'stack-tower',
+    title: '层叠塔（Stack Tower）需求文档',
+    summary:
+      '第 34 款小游戏的需求文档：方块在塔顶左右摆动，点击落下后与下方重叠部分保留、悬空部分裁切；完美对齐加分与连击、随层数递增的摆动速度、镜头跟随塔身、一言寄语失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: stackTower,
   },
 ]
 
