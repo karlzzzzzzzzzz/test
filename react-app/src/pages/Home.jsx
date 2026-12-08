@@ -406,6 +406,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-07', '3 min'], link: '开始堆叠' },
   },
+  {
+    title: '气球射击',
+    to: '/balloon-pop',
+    keywords: ['BalloonPop', '气球射击', '瞄准', '连击', '限时', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Balloon Pop 气球射击：限时移动准星击破上升的气球，连击加分、金色气球加时、炸弹扣分，考验瞄准与节奏',
+    dataKeywords: 'BalloonPop 气球射击 瞄准 连击 金色气球 炸弹 限时 街机',
+    span: '3',
+    footer: { meta: ['2026-12-08', '3 min'], link: '开始射击' },
+  },
 ]
 
 const PIPELINE = [

@@ -74,6 +74,8 @@ const FruitCatch = lazy(() => import('./pages/FruitCatch'))
 const SkyDodge = lazy(() => import('./pages/SkyDodge'))
 // 层叠塔（Canvas 2D 摆动方块 + 点击落下 + 裁切堆叠），按需加载（独立分包）
 const StackTower = lazy(() => import('./pages/StackTower'))
+// 气球射击（Canvas 2D 限时瞄准 + 连击 + 特殊气球），按需加载（独立分包）
+const BalloonPop = lazy(() => import('./pages/BalloonPop'))
 // 南昌旅游介绍页（图文静态页 + 图集灯箱），按需加载
 const Nanchang = lazy(() => import('./pages/Nanchang'))
 // 文档页依赖 marked 解析 markdown，按需加载
@@ -368,6 +370,14 @@ function App() {
           element={
             <Suspense fallback={pageLoading}>
               <StackTower />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/balloon-pop"
+          element={
+            <Suspense fallback={pageLoading}>
+              <BalloonPop />
             </Suspense>
           }
         />

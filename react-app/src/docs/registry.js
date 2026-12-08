@@ -31,6 +31,7 @@ import stickHero from './stick-hero.md?raw'
 import fruitCatch from './fruit-catch.md?raw'
 import skyDodge from './sky-dodge.md?raw'
 import stackTower from './stack-tower.md?raw'
+import balloonPop from './balloon-pop.md?raw'
 
 export const docs = [
   {
@@ -342,6 +343,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: stackTower,
+  },
+  {
+    slug: 'balloon-pop',
+    title: '气球射击（Balloon Pop）需求文档',
+    summary:
+      '第 35 款小游戏的需求文档：限时移动准星击破上升气球，普通气球按连击加分、金色气球高分加时、炸弹扣分并中断连击；2.5s 连击衰减、三档限时与生成速度、键盘准星可访问性、一言寄语失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: balloonPop,
   },
 ]
 
