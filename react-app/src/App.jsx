@@ -76,6 +76,8 @@ const SkyDodge = lazy(() => import('./pages/SkyDodge'))
 const StackTower = lazy(() => import('./pages/StackTower'))
 // 气球射击（Canvas 2D 限时瞄准 + 连击 + 特殊气球），按需加载（独立分包）
 const BalloonPop = lazy(() => import('./pages/BalloonPop'))
+// Flappy 小鸟（Canvas 2D 重力物理 + 管道 + 单键扇翅），按需加载（独立分包）
+const FlappyBird = lazy(() => import('./pages/FlappyBird'))
 // 南昌旅游介绍页（图文静态页 + 图集灯箱），按需加载
 const Nanchang = lazy(() => import('./pages/Nanchang'))
 // 文档页依赖 marked 解析 markdown，按需加载
@@ -378,6 +380,14 @@ function App() {
           element={
             <Suspense fallback={pageLoading}>
               <BalloonPop />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/flappy-bird"
+          element={
+            <Suspense fallback={pageLoading}>
+              <FlappyBird />
             </Suspense>
           }
         />

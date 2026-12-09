@@ -32,6 +32,7 @@ import fruitCatch from './fruit-catch.md?raw'
 import skyDodge from './sky-dodge.md?raw'
 import stackTower from './stack-tower.md?raw'
 import balloonPop from './balloon-pop.md?raw'
+import flappyBird from './flappy-bird.md?raw'
 
 export const docs = [
   {
@@ -353,6 +354,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: balloonPop,
+  },
+  {
+    slug: 'flappy-bird',
+    title: 'Flappy 小鸟（Flappy Bird）需求文档',
+    summary:
+      '第 36 款小游戏的需求文档：点击扇翅让小鸟穿过管道间隙，重力下落与圆形-矩形碰撞判定；三档难度（重力/扇翅/管道速度/间隙宽度）、通过计分、触地/触顶处理、一言寄语失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: flappyBird,
   },
 ]
 

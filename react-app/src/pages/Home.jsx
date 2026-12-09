@@ -416,6 +416,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-08', '3 min'], link: '开始射击' },
   },
+  {
+    title: 'Flappy 小鸟',
+    to: '/flappy-bird',
+    keywords: ['FlappyBird', 'Flappy', '小鸟', '飞行', '管道', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Flappy Bird 小鸟：点击扇翅穿过管道间隙，重力下落与碰撞判定，考节奏，看你能飞多远',
+    dataKeywords: 'FlappyBird 小鸟 飞行 管道 扇翅 重力 街机',
+    span: '3',
+    footer: { meta: ['2026-12-09', '3 min'], link: '开始飞行' },
+  },
 ]
 
 const PIPELINE = [
