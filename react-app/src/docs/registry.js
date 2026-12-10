@@ -34,6 +34,7 @@ import stackTower from './stack-tower.md?raw'
 import balloonPop from './balloon-pop.md?raw'
 import flappyBird from './flappy-bird.md?raw'
 import rhythmTap from './rhythm-tap.md?raw'
+import basketballShot from './basketball-shot.md?raw'
 
 export const docs = [
   {
@@ -375,6 +376,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: rhythmTap,
+  },
+  {
+    slug: 'basketball-shot',
+    title: '投篮（Basketball Shot）需求文档',
+    summary:
+      '第 38 款小游戏的需求文档：拖拽或键盘设定角度力度投篮，篮球按抛物线飞行，自上而下穿过筐线得分，连中递增加成；筐沿打铁反弹、球出界回位重投、移动篮筐、一言寄语失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: basketballShot,
   },
 ]
 

@@ -436,6 +436,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-10', '3 min'], link: '开始打拍' },
   },
+  {
+    title: '投篮',
+    to: '/basketball-shot',
+    keywords: ['BasketballShot', '投篮', '抛物线', '瞄准', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Basketball Shot 投篮：拖拽瞄准抛物线出手，命中移动篮筐得分，连中加成，考验手感与预判',
+    dataKeywords: 'BasketballShot 投篮 抛物线 瞄准 篮筐 连中 街机',
+    span: '3',
+    footer: { meta: ['2026-12-10', '3 min'], link: '开始投篮' },
+  },
 ]
 
 const PIPELINE = [
