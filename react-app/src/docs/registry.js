@@ -33,6 +33,7 @@ import skyDodge from './sky-dodge.md?raw'
 import stackTower from './stack-tower.md?raw'
 import balloonPop from './balloon-pop.md?raw'
 import flappyBird from './flappy-bird.md?raw'
+import rhythmTap from './rhythm-tap.md?raw'
 
 export const docs = [
   {
@@ -364,6 +365,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: flappyBird,
+  },
+  {
+    slug: 'rhythm-tap',
+    title: '节奏大师（Rhythm Tap）需求文档',
+    summary:
+      '第 37 款小游戏的需求文档：四轨音符下落，在判定线按下对应轨道键，按时间差分档 Perfect / Good / Miss；连击与准确率评分、三档 BPM 与判定窗口、键盘与四轨触控按钮双输入、一言寄语失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: rhythmTap,
   },
 ]
 

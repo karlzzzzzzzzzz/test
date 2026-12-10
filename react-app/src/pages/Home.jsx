@@ -426,6 +426,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-09', '3 min'], link: '开始飞行' },
   },
+  {
+    title: '节奏大师',
+    to: '/rhythm-tap',
+    keywords: ['RhythmTap', '节奏大师', '音游', '判定', '连击', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Rhythm Tap 节奏大师：四轨音符下落，在判定线按下对应键，Perfect / Good / Miss 判定与准确率评分',
+    dataKeywords: 'RhythmTap 节奏大师 音游 判定 Perfect Good Miss 连击 准确率 街机',
+    span: '3',
+    footer: { meta: ['2026-12-10', '3 min'], link: '开始打拍' },
+  },
 ]
 
 const PIPELINE = [

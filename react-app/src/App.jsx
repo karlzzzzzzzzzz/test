@@ -78,6 +78,8 @@ const StackTower = lazy(() => import('./pages/StackTower'))
 const BalloonPop = lazy(() => import('./pages/BalloonPop'))
 // Flappy 小鸟（Canvas 2D 重力物理 + 管道 + 单键扇翅），按需加载（独立分包）
 const FlappyBird = lazy(() => import('./pages/FlappyBird'))
+// 节奏大师（Canvas 2D 四轨下落 + 判定线 + 准确率评分），按需加载（独立分包）
+const RhythmTap = lazy(() => import('./pages/RhythmTap'))
 // 南昌旅游介绍页（图文静态页 + 图集灯箱），按需加载
 const Nanchang = lazy(() => import('./pages/Nanchang'))
 // 文档页依赖 marked 解析 markdown，按需加载
@@ -388,6 +390,14 @@ function App() {
           element={
             <Suspense fallback={pageLoading}>
               <FlappyBird />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/rhythm-tap"
+          element={
+            <Suspense fallback={pageLoading}>
+              <RhythmTap />
             </Suspense>
           }
         />
