@@ -446,6 +446,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-10', '3 min'], link: '开始投篮' },
   },
+  {
+    title: '跑酷',
+    to: '/endless-runner',
+    keywords: ['EndlessRunner', '跑酷', '跳跃', '躲避', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Endless Runner 跑酷：自动奔跑，点击跳跃与二段跳躲避地面尖刺和低空飞鸟，速度递增距离计分',
+    dataKeywords: 'EndlessRunner 跑酷 跳跃 二段跳 障碍 距离 街机',
+    span: '3',
+    footer: { meta: ['2026-12-11', '3 min'], link: '开始奔跑' },
+  },
 ]
 
 const PIPELINE = [

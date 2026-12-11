@@ -35,6 +35,7 @@ import balloonPop from './balloon-pop.md?raw'
 import flappyBird from './flappy-bird.md?raw'
 import rhythmTap from './rhythm-tap.md?raw'
 import basketballShot from './basketball-shot.md?raw'
+import endlessRunner from './endless-runner.md?raw'
 
 export const docs = [
   {
@@ -386,6 +387,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: basketballShot,
+  },
+  {
+    slug: 'endless-runner',
+    title: '跑酷（Endless Runner）需求文档',
+    summary:
+      '第 39 款小游戏的需求文档：自动奔跑 + 点击跳跃 / 二段跳，躲开地面尖刺与低空飞鸟，速度递增、距离计分；三档初速与加速度、AABB 碰撞、越过障碍统计、一言寄语失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: endlessRunner,
   },
 ]
 
