@@ -84,6 +84,8 @@ const RhythmTap = lazy(() => import('./pages/RhythmTap'))
 const BasketballShot = lazy(() => import('./pages/BasketballShot'))
 // 跑酷（Canvas 2D 自动奔跑 + 二段跳 + 障碍碰撞），按需加载（独立分包）
 const EndlessRunner = lazy(() => import('./pages/EndlessRunner'))
+// 弹球打靶（Canvas 2D 挡板反弹 + 靶块消除 + 关卡递进），按需加载（独立分包）
+const PinballTarget = lazy(() => import('./pages/PinballTarget'))
 // 南昌旅游介绍页（图文静态页 + 图集灯箱），按需加载
 const Nanchang = lazy(() => import('./pages/Nanchang'))
 // 文档页依赖 marked 解析 markdown，按需加载
@@ -418,6 +420,14 @@ function App() {
           element={
             <Suspense fallback={pageLoading}>
               <EndlessRunner />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/pinball-target"
+          element={
+            <Suspense fallback={pageLoading}>
+              <PinballTarget />
             </Suspense>
           }
         />

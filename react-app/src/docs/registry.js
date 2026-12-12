@@ -36,6 +36,7 @@ import flappyBird from './flappy-bird.md?raw'
 import rhythmTap from './rhythm-tap.md?raw'
 import basketballShot from './basketball-shot.md?raw'
 import endlessRunner from './endless-runner.md?raw'
+import pinballTarget from './pinball-target.md?raw'
 
 export const docs = [
   {
@@ -397,6 +398,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: endlessRunner,
+  },
+  {
+    slug: 'pinball-target',
+    title: '弹球打靶（Pinball Target）需求文档',
+    summary:
+      '第 40 款小游戏的需求文档：移动挡板接球反弹，击碎彩色靶块得分，清空全部靶块进入下一关；挡板击球点决定反弹角度、球速与关卡递增、三命与限时双结算、一言寄语失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: pinballTarget,
   },
 ]
 

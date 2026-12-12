@@ -456,6 +456,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-11', '3 min'], link: '开始奔跑' },
   },
+  {
+    title: '弹球打靶',
+    to: '/pinball-target',
+    keywords: ['PinballTarget', '弹球', '打靶', '挡板', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Pinball Target 弹球打靶：移动挡板接球反弹，击碎彩色靶块得分，清空过关，球速与关卡递增',
+    dataKeywords: 'PinballTarget 弹球 打靶 挡板 反弹 靶块 关卡 街机',
+    span: '3',
+    footer: { meta: ['2026-12-12', '3 min'], link: '开始击球' },
+  },
 ]
 
 const PIPELINE = [
