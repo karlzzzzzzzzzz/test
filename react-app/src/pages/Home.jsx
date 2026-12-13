@@ -466,6 +466,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-12', '3 min'], link: '开始击球' },
   },
+  {
+    title: '躲避球',
+    to: '/dodgeball',
+    keywords: ['Dodgeball', '躲避球', '走位', '反击', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Dodgeball 躲避球：左右走位躲避斜飞来球，冷却就绪发射反击球击碎来球得分，逐波过关球速递增',
+    dataKeywords: 'Dodgeball 躲避球 走位 反击 波次 关卡 街机',
+    span: '3',
+    footer: { meta: ['2026-12-13', '3 min'], link: '开始躲避' },
+  },
 ]
 
 const PIPELINE = [

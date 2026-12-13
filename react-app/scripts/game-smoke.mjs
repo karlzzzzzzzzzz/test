@@ -220,6 +220,12 @@ const signatureExpr = `(() => {
   return { hash: h, samples: n, distinct: distinct.size };
 })()`
 
+// 跟踪色匹配条件：传了 --track-color 时按 ±45 容差匹配该色，否则回退棕色篮子判定
+const trackRgb = parseHex(opts.trackColor) ? hexToRgb(parseHex(opts.trackColor)) : null
+const colorCond = trackRgb
+  ? `Math.abs(r - ${trackRgb.r}) <= 45 && Math.abs(g - ${trackRgb.g}) <= 45 && Math.abs(b - ${trackRgb.b}) <= 45`
+  : `r >= 100 && r <= 230 && g >= 60 && g <= 190 && b >= 20 && b <= 110 && (g - b) >= 30 && r > g`
+
 /** 跟踪色质心：在指定纵向带内按颜色条件求 x 比例，用于验证篮子/挡板跟随指针 */
 const centroidExpr = `(() => {
   const c = document.querySelector(${JSON.stringify(opts.canvas)});
@@ -234,8 +240,7 @@ const centroidExpr = `(() => {
     for (let x = 0; x < c.width; x++) {
       const i = (y * c.width + x) * 4;
       const r = d[i], g = d[i + 1], b = d[i + 2];
-      // 棕色篮子判定：排除红色水果（g≈b）与金色水果（g>190）
-      if (r >= 100 && r <= 230 && g >= 60 && g <= 190 && b >= 20 && b <= 110 && (g - b) >= 30 && r > g) {
+      if (${colorCond}) {
         sx += x; n++;
       }
     }
@@ -271,6 +276,14 @@ const pointerExpr = (xRatio, type) => `(() => {
 function parseHex(hex) {
   const m = /^#?([0-9a-f]{6})$/i.exec(hex || '')
   return m ? m[1].toLowerCase() : ''
+}
+
+function hexToRgb(hex) {
+  return {
+    r: parseInt(hex.slice(0, 2), 16),
+    g: parseInt(hex.slice(2, 4), 16),
+    b: parseInt(hex.slice(4, 6), 16),
+  }
 }
 
 async function main() {

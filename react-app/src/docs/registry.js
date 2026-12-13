@@ -37,6 +37,7 @@ import rhythmTap from './rhythm-tap.md?raw'
 import basketballShot from './basketball-shot.md?raw'
 import endlessRunner from './endless-runner.md?raw'
 import pinballTarget from './pinball-target.md?raw'
+import dodgeball from './dodgeball.md?raw'
 
 export const docs = [
   {
@@ -408,6 +409,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: pinballTarget,
+  },
+  {
+    slug: 'dodgeball',
+    title: '躲避球（Dodgeball）需求文档',
+    summary:
+      '第 41 款小游戏的需求文档：底部左右走位躲避顶部斜飞来球，冷却就绪时发射反击球击碎来球得分；波次清空过关、球速与生成密度递增、被击中扣命配 0.8s 无敌帧、三命与限时双结算、一言寄语失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: dodgeball,
   },
 ]
 
