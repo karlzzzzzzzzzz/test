@@ -38,6 +38,7 @@ import basketballShot from './basketball-shot.md?raw'
 import endlessRunner from './endless-runner.md?raw'
 import pinballTarget from './pinball-target.md?raw'
 import dodgeball from './dodgeball.md?raw'
+import archery from './archery.md?raw'
 
 export const docs = [
   {
@@ -419,6 +420,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: dodgeball,
+  },
+  {
+    slug: 'archery',
+    title: '射箭（Archery）需求文档',
+    summary:
+      '第 43 款小游戏的需求文档：底部弓位瞄准上方游走靶面，箭矢沿直线飞出并被横向风力推偏，越远偏移越大；按落点环数计 10/8/6/4/2 分、连续命中每满 3 次额外 +5、每箭结算后靶点重定位、三档难度（限时/靶面/风力不同）、一言寄语失败降级、双路自动暂停、24h 进度存档、分档最佳记录与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: archery,
   },
 ]
 

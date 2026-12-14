@@ -476,6 +476,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-13', '3 min'], link: '开始躲避' },
   },
+  {
+    title: '射箭',
+    to: '/archery',
+    keywords: ['Archery', '射箭', '瞄准', '风力', '街机'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Archery 射箭：拖动瞄准上方游走的靶面，箭矢被风力横向推偏，按落点环数计分，连击奖励限时挑战',
+    dataKeywords: 'Archery 射箭 瞄准 风力 环数 连击 街机',
+    span: '3',
+    footer: { meta: ['2026-12-14', '3 min'], link: '开始射箭' },
+  },
 ]
 
 const PIPELINE = [
