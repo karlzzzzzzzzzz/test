@@ -486,6 +486,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-14', '3 min'], link: '开始射箭' },
   },
+  {
+    title: '冰壶',
+    to: '/ice-curl',
+    keywords: ['Ice Curl', '冰壶', '力度', '碰撞', '物理'],
+    techTags: ['Canvas2D', 'React Hooks', 'Physics'],
+    desc: 'Ice Curl 冰壶：拖动控制方向与力度，壶石惯性滑行并相互碰撞，按圆心距进行多回合累计计分',
+    dataKeywords: 'Ice Curl 冰壶 力度 惯性 碰撞 回合 物理',
+    span: '3',
+    footer: { meta: ['2026-12-15', '3 min'], link: '开始投壶' },
+  },
 ]
 
 const PIPELINE = [

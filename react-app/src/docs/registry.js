@@ -39,6 +39,7 @@ import endlessRunner from './endless-runner.md?raw'
 import pinballTarget from './pinball-target.md?raw'
 import dodgeball from './dodgeball.md?raw'
 import archery from './archery.md?raw'
+import iceCurl from './ice-curl.md?raw'
 
 export const docs = [
   {
@@ -430,6 +431,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: archery,
+  },
+  {
+    slug: 'ice-curl',
+    title: '冰壶（Ice Curl）需求文档',
+    summary:
+      '第 44 款小游戏的需求文档：拖动瞄准点控制投壶方向与力度，壶石受冰面摩擦减速并产生随机弧线，支持等质量碰撞与边墙反弹；每回合停稳后按圆心距计 5/4/3/2/1 分，多回合累计，三档难度、双路自动暂停、24h 进度存档、分档最佳记录、一言寄语降级与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Physics'],
+    readTime: '约 9 分钟',
+    content: iceCurl,
   },
 ]
 
