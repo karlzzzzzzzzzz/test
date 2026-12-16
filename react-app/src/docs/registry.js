@@ -40,6 +40,7 @@ import pinballTarget from './pinball-target.md?raw'
 import dodgeball from './dodgeball.md?raw'
 import archery from './archery.md?raw'
 import iceCurl from './ice-curl.md?raw'
+import jigsawPuzzle from './jigsaw-puzzle.md?raw'
 
 export const docs = [
   {
@@ -441,6 +442,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Physics'],
     readTime: '约 9 分钟',
     content: iceCurl,
+  },
+  {
+    slug: 'jigsaw-puzzle',
+    title: '拼图（Jigsaw Puzzle）需求文档',
+    summary:
+      '第 45 款小游戏的需求文档：图片被切成 size×size 碎片并打乱，玩家通过点选两块交换或拖拽一块到另一块还原原图；按步数与用时结算得分，三档难度（3×3/4×4/5×5）、三张内置程序化图片、原图预览、双路自动暂停、24h 进度存档、分档最佳记录、一言寄语降级与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Puzzle'],
+    readTime: '约 9 分钟',
+    content: jigsawPuzzle,
   },
 ]
 

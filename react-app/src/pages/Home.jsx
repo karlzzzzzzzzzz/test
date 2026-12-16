@@ -496,6 +496,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-15', '3 min'], link: '开始投壶' },
   },
+  {
+    title: '拼图',
+    to: '/jigsaw-puzzle',
+    keywords: ['Jigsaw', '拼图', '拖拽', '还原', '益智'],
+    techTags: ['DOM', 'React Hooks', 'Puzzle'],
+    desc: 'Jigsaw Puzzle 拼图：拖拽或点选交换打乱的图片碎片还原完整画面，三档网格难度，统计步数与用时',
+    dataKeywords: 'Jigsaw 拼图 拖拽 点选 还原 图片 步数 益智',
+    span: '3',
+    footer: { meta: ['2026-12-16', '3 min'], link: '开始拼图' },
+  },
 ]
 
 const PIPELINE = [
