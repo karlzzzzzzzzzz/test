@@ -41,6 +41,7 @@ import dodgeball from './dodgeball.md?raw'
 import archery from './archery.md?raw'
 import iceCurl from './ice-curl.md?raw'
 import jigsawPuzzle from './jigsaw-puzzle.md?raw'
+import surfing from './surfing.md?raw'
 
 export const docs = [
   {
@@ -452,6 +453,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Puzzle'],
     readTime: '约 9 分钟',
     content: jigsawPuzzle,
+  },
+  {
+    slug: 'surfing',
+    title: '冲浪（Surfing）需求文档',
+    summary:
+      '第 46 款小游戏的需求文档：浪道自上而下滚动，玩家横向走位避开礁石、从开口穿过浪门；穿门累计连击并持续加速，撞礁石扣生命并打断连击，限时耗尽或生命归零结束并结算。含三档难度、指针即时定位与键盘转向双输入、撞后无敌帧、双路自动暂停、24h 进度存档、分档最佳记录、一言寄语降级与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Action'],
+    readTime: '约 9 分钟',
+    content: surfing,
   },
 ]
 

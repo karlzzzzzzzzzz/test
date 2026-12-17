@@ -506,6 +506,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-16', '3 min'], link: '开始拼图' },
   },
+  {
+    title: '冲浪',
+    to: '/surfing',
+    keywords: ['Surfing', '冲浪', '躲避', '浪门', '连击'],
+    techTags: ['Canvas2D', 'React Hooks', 'Action'],
+    desc: 'Surfing 冲浪：横向走位躲开礁石、穿过浪门累计连击与加速，限时挑战与生命机制',
+    dataKeywords: 'Surfing 冲浪 礁石 浪门 连击 加速 限时',
+    span: '3',
+    footer: { meta: ['2026-12-17', '3 min'], link: '开始冲浪' },
+  },
 ]
 
 const PIPELINE = [
