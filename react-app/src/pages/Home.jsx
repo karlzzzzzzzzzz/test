@@ -516,6 +516,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-17', '3 min'], link: '开始冲浪' },
   },
+  {
+    title: '叠杯子',
+    to: '/cup-stack',
+    keywords: ['Cup Stack', '叠杯子', '节奏', '连击', '手速'],
+    techTags: ['Canvas2D', 'React Hooks', 'Rhythm'],
+    desc: 'Cup Stack 叠杯子：看准节奏指针进入目标区的瞬间叠杯，4-3-2-1 金字塔逐层堆叠，连击与完美判定计分',
+    dataKeywords: 'Cup Stack 叠杯子 节奏 目标区 连击 完美 金字塔',
+    span: '3',
+    footer: { meta: ['2026-12-19', '3 min'], link: '开始叠杯' },
+  },
 ]
 
 const PIPELINE = [

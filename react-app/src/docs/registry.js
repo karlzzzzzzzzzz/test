@@ -42,6 +42,7 @@ import archery from './archery.md?raw'
 import iceCurl from './ice-curl.md?raw'
 import jigsawPuzzle from './jigsaw-puzzle.md?raw'
 import surfing from './surfing.md?raw'
+import cupStack from './cup-stack.md?raw'
 
 export const docs = [
   {
@@ -463,6 +464,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Action'],
     readTime: '约 9 分钟',
     content: surfing,
+  },
+  {
+    slug: 'cup-stack',
+    title: '叠杯子（Cup Stack）需求文档',
+    summary:
+      '第 47 款小游戏的需求文档：节奏指针在条上来回扫动，玩家在指针进入随机目标区的瞬间叠杯，按 4-3-2-1 金字塔逐层堆叠；命中累加连击与得分、完美判定额外奖励、失误扣时并中断连击、每 10 杯完成一层加速并补时。含三档难度、0.35s 冷却防连点、双路自动暂停、24h 进度存档、分档最佳记录、一言寄语降级与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Rhythm'],
+    readTime: '约 9 分钟',
+    content: cupStack,
   },
 ]
 
