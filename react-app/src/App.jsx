@@ -98,6 +98,8 @@ const JigsawPuzzle = lazy(() => import('./pages/JigsawPuzzle'))
 const Surfing = lazy(() => import('./pages/Surfing'))
 // 叠杯子（Canvas 2D 节奏判定 + 4-3-2-1 金字塔叠层），按需加载（独立分包）
 const CupStack = lazy(() => import('./pages/CupStack'))
+// 攀岩（DOM 网格换手 + 可解性校验 + 撤销），按需加载（独立分包）
+const RockClimbing = lazy(() => import('./pages/RockClimbing'))
 // 南昌旅游介绍页（图文静态页 + 图集灯箱），按需加载
 const Nanchang = lazy(() => import('./pages/Nanchang'))
 // 文档页依赖 marked 解析 markdown，按需加载
@@ -488,6 +490,14 @@ function App() {
           element={
             <Suspense fallback={pageLoading}>
               <CupStack />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/rock-climbing"
+          element={
+            <Suspense fallback={pageLoading}>
+              <RockClimbing />
             </Suspense>
           }
         />

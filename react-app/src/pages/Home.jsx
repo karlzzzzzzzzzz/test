@@ -526,6 +526,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-19', '3 min'], link: '开始叠杯' },
   },
+  {
+    title: '攀岩',
+    to: '/rock-climbing',
+    keywords: ['Rock Climbing', '攀岩', '换手', '落点', '撤销'],
+    techTags: ['DOM', 'React Hooks', 'Strategy'],
+    desc: 'Rock Climbing 攀岩：在岩壁上逐行换手向上，避开松动石块与空缺，有限撤销与限时高度挑战',
+    dataKeywords: 'Rock Climbing 攀岩 抓手 松动 落点 撤销 高度',
+    span: '3',
+    footer: { meta: ['2026-12-21', '3 min'], link: '开始攀岩' },
+  },
 ]
 
 const PIPELINE = [

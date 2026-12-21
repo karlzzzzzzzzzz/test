@@ -43,6 +43,7 @@ import iceCurl from './ice-curl.md?raw'
 import jigsawPuzzle from './jigsaw-puzzle.md?raw'
 import surfing from './surfing.md?raw'
 import cupStack from './cup-stack.md?raw'
+import rockClimbing from './rock-climbing.md?raw'
 
 export const docs = [
   {
@@ -474,6 +475,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Rhythm'],
     readTime: '约 9 分钟',
     content: cupStack,
+  },
+  {
+    slug: 'rock-climbing',
+    title: '攀岩（Rock Climbing）需求文档',
+    summary:
+      '第 48 款小游戏的需求文档：岩壁抽象成行×列网格，每行只有少数稳固抓手，玩家在下一行 ±1 列内向上换手；踩到松动石块或空缺会滑坠掉命并扣时，限时内登顶或按最高高度结算。含程序化生成 + BFS 可解性校验、三档难度、有限次数撤销、双路自动暂停、24h 进度存档、分档最佳记录、一言寄语降级与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Strategy'],
+    readTime: '约 9 分钟',
+    content: rockClimbing,
   },
 ]
 
