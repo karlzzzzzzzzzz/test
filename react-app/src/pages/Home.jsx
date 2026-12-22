@@ -536,6 +536,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-21', '3 min'], link: '开始攀岩' },
   },
+  {
+    title: '滑板',
+    to: '/skateboard',
+    keywords: ['Skateboard', '滑板', '蓄力', '翻板', '特技'],
+    techTags: ['Canvas2D', 'React Hooks', 'Action'],
+    desc: 'Skateboard 滑板：蓄力起跳跨越沟壑、躲开路障，空中翻板整圈落地判定特技并累积连击',
+    dataKeywords: 'Skateboard 滑板 蓄力 跳跃 沟壑 路障 翻板 特技 连击',
+    span: '3',
+    footer: { meta: ['2026-12-22', '3 min'], link: '开始滑板' },
+  },
 ]
 
 const PIPELINE = [

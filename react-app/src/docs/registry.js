@@ -44,6 +44,7 @@ import jigsawPuzzle from './jigsaw-puzzle.md?raw'
 import surfing from './surfing.md?raw'
 import cupStack from './cup-stack.md?raw'
 import rockClimbing from './rock-climbing.md?raw'
+import skateboard from './skateboard.md?raw'
 
 export const docs = [
   {
@@ -485,6 +486,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Strategy'],
     readTime: '约 9 分钟',
     content: rockClimbing,
+  },
+  {
+    slug: 'skateboard',
+    title: '滑板（Skateboard）需求文档',
+    summary:
+      '第 49 款小游戏的需求文档：滑道持续左移，玩家横向走位躲开路障、蓄力起跳跨越沟壑；空中按翻板键累计旋转，落地角度为整圈时判定特技成功并按连击倍率加分，否则摔倒掉命。含三档难度、蓄力跳物理、金币收集、撞后无敌帧、掉沟即结束、双路自动暂停、24h 进度存档、分档最佳记录、一言寄语降级与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Action'],
+    readTime: '约 9 分钟',
+    content: skateboard,
   },
 ]
 

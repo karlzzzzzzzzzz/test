@@ -1,15 +1,15 @@
 # 项目功能详细说明（基线文档）
 
-> 本文档基于 2026-11-04 对 `react-app` 源码的全量梳理生成，2026-11-05 增量同步「推箱子」，2026-11-08 补齐「关灯挑战 / 四连棋 / 连连看 / 黑白棋 / 扫雷」并校正技术栈与编号口径，2026-11-09 增量同步「天气卡片请求链路健壮性（四态 / 超时重试 / 快照降级 / 指数退避）」，2026-11-09 增量同步「迷宫寻路」，2026-11-10 增量同步「数独」并将今日游戏挑战轮换池补齐为 16 款，2026-11-12 增量同步「五子棋（Gomoku）」并修正番茄钟统计口径（新增 `pomodoro-sessions-v1` session 数组 + 「最近 24h N 个有效番茄钟」滚动窗口），2026-11-13 增量同步「接水管（Pipe Connect）」，2026-11-17 增量同步「数织（Nonogram）」，2026-11-17 增量同步「跳棋（Checkers）」，2026-11-18 增量同步「一笔画（One Stroke）」与「消消乐（Match 3）」并将 DragList 修正为插入式排序，2026-11-19 增量同步「生命游戏（Game of Life）」，2026-11-20 增量同步「汉诺塔（Tower of Hanoi）」，2026-11-23 增量同步「钢琴块（Piano Tiles）」，2026-11-24 增量同步「数回（Slitherlink）」，2026-11-25 增量同步「井字棋（Tic-Tac-Toe）」，2026-11-26 增量同步「西蒙记忆（Simon Says）」，2026-11-27 增量同步「泡泡龙（Bubble Shooter）」，2026-12-01 增量同步「见缝插针（Pin Circle）」，2026-12-02 增量同步「猜数字（Bulls & Cows）」，2026-12-03 增量同步「棍子英雄（Stick Hero）」，2026-12-04 增量同步「接水果（Fruit Catch）」，2026-12-06 增量同步「飞行躲避（Sky Dodge）」，2026-12-07 增量同步「层叠塔（Stack Tower）」，2026-12-08 增量同步「气球射击（Balloon Pop）」，2026-12-09 增量同步「Flappy 小鸟（Flappy Bird）」，2026-12-10 增量同步「节奏大师（Rhythm Tap）」，2026-12-10 增量同步「投篮（Basketball Shot）」，2026-12-11 增量同步「跑酷（Endless Runner）」，2026-12-12 增量同步「弹球打靶（Pinball Target）」，2026-12-13 增量同步「躲避球（Dodgeball）」，2026-12-14 增量同步「射箭（Archery）」，2026-12-15 增量同步「冰壶（Ice Curl）」，2026-12-16 增量同步「拼图（Jigsaw Puzzle）」，2026-12-17 增量同步「冲浪（Surfing）」，2026-12-19 增量同步「叠杯子（Cup Stack）」，2026-12-21 增量同步「攀岩（Rock Climbing）」，是当前项目**实际已实现功能**的客观描述。
+> 本文档基于 2026-11-04 对 `react-app` 源码的全量梳理生成，2026-11-05 增量同步「推箱子」，2026-11-08 补齐「关灯挑战 / 四连棋 / 连连看 / 黑白棋 / 扫雷」并校正技术栈与编号口径，2026-11-09 增量同步「天气卡片请求链路健壮性（四态 / 超时重试 / 快照降级 / 指数退避）」，2026-11-09 增量同步「迷宫寻路」，2026-11-10 增量同步「数独」并将今日游戏挑战轮换池补齐为 16 款，2026-11-12 增量同步「五子棋（Gomoku）」并修正番茄钟统计口径（新增 `pomodoro-sessions-v1` session 数组 + 「最近 24h N 个有效番茄钟」滚动窗口），2026-11-13 增量同步「接水管（Pipe Connect）」，2026-11-17 增量同步「数织（Nonogram）」，2026-11-17 增量同步「跳棋（Checkers）」，2026-11-18 增量同步「一笔画（One Stroke）」与「消消乐（Match 3）」并将 DragList 修正为插入式排序，2026-11-19 增量同步「生命游戏（Game of Life）」，2026-11-20 增量同步「汉诺塔（Tower of Hanoi）」，2026-11-23 增量同步「钢琴块（Piano Tiles）」，2026-11-24 增量同步「数回（Slitherlink）」，2026-11-25 增量同步「井字棋（Tic-Tac-Toe）」，2026-11-26 增量同步「西蒙记忆（Simon Says）」，2026-11-27 增量同步「泡泡龙（Bubble Shooter）」，2026-12-01 增量同步「见缝插针（Pin Circle）」，2026-12-02 增量同步「猜数字（Bulls & Cows）」，2026-12-03 增量同步「棍子英雄（Stick Hero）」，2026-12-04 增量同步「接水果（Fruit Catch）」，2026-12-06 增量同步「飞行躲避（Sky Dodge）」，2026-12-07 增量同步「层叠塔（Stack Tower）」，2026-12-08 增量同步「气球射击（Balloon Pop）」，2026-12-09 增量同步「Flappy 小鸟（Flappy Bird）」，2026-12-10 增量同步「节奏大师（Rhythm Tap）」，2026-12-10 增量同步「投篮（Basketball Shot）」，2026-12-11 增量同步「跑酷（Endless Runner）」，2026-12-12 增量同步「弹球打靶（Pinball Target）」，2026-12-13 增量同步「躲避球（Dodgeball）」，2026-12-14 增量同步「射箭（Archery）」，2026-12-15 增量同步「冰壶（Ice Curl）」，2026-12-16 增量同步「拼图（Jigsaw Puzzle）」，2026-12-17 增量同步「冲浪（Surfing）」，2026-12-19 增量同步「叠杯子（Cup Stack）」，2026-12-21 增量同步「攀岩（Rock Climbing）」，2026-12-22 增量同步「滑板（Skateboard）」，是当前项目**实际已实现功能**的客观描述。
 > 用途：作为基线（Baseline），供 prd-scheduler 定时生成的需求文档进行对比——新需求应在此基线上增量描述，对比时可快速识别"新增 / 修改 / 删除"的功能点。
 >
-> **编号规则**：文中「第 N 款小游戏」统一按**小游戏上线顺序**编号，不含 `/game` 飞机大战与工具页（番茄钟 / 简历 / 南昌旅游 / 文档中心）；截至 2026-12-21 共 48 款。历史章节中的「作品卡片数」是首页入口卡的另一个口径，两者不混用。
+> **编号规则**：文中「第 N 款小游戏」统一按**小游戏上线顺序**编号，不含 `/game` 飞机大战与工具页（番茄钟 / 简历 / 南昌旅游 / 文档中心）；截至 2026-12-22 共 49 款。历史章节中的「作品卡片数」是首页入口卡的另一个口径，两者不混用。
 
 ## 1. 项目概览
 
 ### 1.1 项目定位
 
-一个由 AI Agent 全自动构建的作品集网站（首页明确宣传"100% AI 生成代码，0 行人工编码"），包含 3D 射击游戏、2048 小游戏、俄罗斯方块、贪吃蛇、打砖块、记忆翻牌、打地鼠、数字华容道、关灯挑战、四连棋、连连看、推箱子、黑白棋、扫雷、迷宫寻路、数独、五子棋（Gomoku）、接水管（Pipe Connect）、数织（Nonogram）、跳棋（Checkers）、一笔画（One Stroke）、消消乐（Match 3）、生命游戏（Game of Life）、汉诺塔（Tower of Hanoi）、钢琴块（Piano Tiles）、数回（Slitherlink）、井字棋（Tic-Tac-Toe）、西蒙记忆（Simon Says）、泡泡龙（Bubble Shooter）、见缝插针（Pin Circle）、猜数字（Bulls & Cows）、棍子英雄（Stick Hero）、接水果（Fruit Catch）、飞行躲避（Sky Dodge）、层叠塔（Stack Tower）、气球射击（Balloon Pop）、Flappy 小鸟（Flappy Bird）、节奏大师（Rhythm Tap）、投篮（Basketball Shot）、跑酷（Endless Runner）、弹球打靶（Pinball Target）、躲避球（Dodgeball）、射箭（Archery）、冰壶（Ice Curl）、拼图（Jigsaw Puzzle）、冲浪（Surfing）、叠杯子（Cup Stack）、攀岩（Rock Climbing）、番茄时钟、在线简历、南昌旅游介绍、技术文档中心五十二**大功能模块**。
+一个由 AI Agent 全自动构建的作品集网站（首页明确宣传"100% AI 生成代码，0 行人工编码"），包含 3D 射击游戏、2048 小游戏、俄罗斯方块、贪吃蛇、打砖块、记忆翻牌、打地鼠、数字华容道、关灯挑战、四连棋、连连看、推箱子、黑白棋、扫雷、迷宫寻路、数独、五子棋（Gomoku）、接水管（Pipe Connect）、数织（Nonogram）、跳棋（Checkers）、一笔画（One Stroke）、消消乐（Match 3）、生命游戏（Game of Life）、汉诺塔（Tower of Hanoi）、钢琴块（Piano Tiles）、数回（Slitherlink）、井字棋（Tic-Tac-Toe）、西蒙记忆（Simon Says）、泡泡龙（Bubble Shooter）、见缝插针（Pin Circle）、猜数字（Bulls & Cows）、棍子英雄（Stick Hero）、接水果（Fruit Catch）、飞行躲避（Sky Dodge）、层叠塔（Stack Tower）、气球射击（Balloon Pop）、Flappy 小鸟（Flappy Bird）、节奏大师（Rhythm Tap）、投篮（Basketball Shot）、跑酷（Endless Runner）、弹球打靶（Pinball Target）、躲避球（Dodgeball）、射箭（Archery）、冰壶（Ice Curl）、拼图（Jigsaw Puzzle）、冲浪（Surfing）、叠杯子（Cup Stack）、攀岩（Rock Climbing）、滑板（Skateboard）、番茄时钟、在线简历、南昌旅游介绍、技术文档中心五十三**大功能模块**。
 
 ### 1.2 技术栈
 
@@ -80,6 +80,7 @@ react-app/src/
 │   ├── Surfing.jsx / .css    # 冲浪页面壳（Canvas 浪道：指针即时定位 + 键盘连续转向；rAF 推进；24h 存档 + 双路自动暂停）
 │   ├── CupStack.jsx / .css    # 叠杯子页面壳（Canvas 节奏条 + 4-3-2-1 杯塔；点击/空格叠杯，0.35s 冷却；24h 存档 + 双路自动暂停）
 │   ├── RockClimbing.jsx / .css    # 攀岩页面壳（DOM 网格换手：role=grid + gridcell + roving tabindex；点击/方向键攀升、Z 撤销；rAF 仅推进限时；24h 存档 + 双路自动暂停）
+│   ├── Skateboard.jsx / .css    # 滑板页面壳（Canvas 蓄力跳 + 空中翻板特技：指针/键盘横移、按住蓄力、松开起跳；rAF 推进；24h 存档 + 双路自动暂停）
 │   ├── Pomodoro.jsx / .css      # 番茄时钟
 │   ├── Nanchang.jsx / .css      # 南昌旅游介绍（手账风图文页 + 攻略图集灯箱）
 │   ├── Resume.jsx / .css        # 在线简历
@@ -134,6 +135,7 @@ react-app/src/
 │   └── SurfEngine.js        # 冲浪引擎（纯逻辑：里程驱动生成礁石/浪门、圆形碰撞与无敌帧、穿门连击加速、限时结算、validateSurfSave 坏档校验）
 │   └── CupStackEngine.js        # 叠杯子引擎（纯逻辑：指针往返反射、目标区命中/完美判定、连击计分、叠层加速补时、validateCupStackSave 坏档校验）
 │   └── RockClimbEngine.js        # 攀岩引擎（纯逻辑：程序化生成 + BFS 可解性校验、±1 列换手、三态格子判定、有限撤销、限时结算、validateRockClimbSave 坏档校验）
+│   └── SkateEngine.js        # 滑板引擎（纯逻辑：蓄力跳物理、路障/沟壑/金币生成与碰撞、整圈翻板特技结算、连击倍率、validateSkateSave 坏档校验）
 ├── components/
 │   ├── Navbar.jsx               # 顶部导航
 │   ├── MouseTrail.jsx           # 鼠标轨迹特效（Canvas）
@@ -208,6 +210,7 @@ react-app/src/
 | `/surfing` | Surfing surfing | **lazy 懒加载**（含引擎逻辑，独立分包） |
 | `/cup-stack` | CupStack cup-stack | **lazy 懒加载**（含引擎逻辑，独立分包） |
 | `/rock-climbing` | RockClimbing rock-climbing | **lazy 懒加载**（含引擎逻辑，独立分包） |
+| `/skateboard` | Skateboard skateboard | **lazy 懒加载**（含引擎逻辑，独立分包） |
 | `*` | NotFound 404 | 直接引入 |
 
 懒加载统一使用 `<Suspense fallback="加载中…">`。
@@ -240,8 +243,8 @@ Bento Grid 网格布局，自上而下：
    - **AI 技术栈卡片**：11 个技能标签（VibeCode、AgentCode、RAG、React 等），包裹在**可拖拽排序**的 DragList 中（支持 Alt+↑/↓ 键盘上移/下移，见 3.1.3）。
    - **本地天气卡片**（见 3.1.1）。
 3. **Agent 工作流**：4 张流程卡（需求理解 → 代码生成 → 浏览器自测 → 构建部署），可 Tab 聚焦（tabindex=0 + role="group"）。
-4. **作品入口**（原「精选作品」+「技术实践」两区块合并，路由去重）：52 张由 `CardLayout` 渲染的卡片（飞机大战→/game、番茄时钟→/pomodoro、在线简历→/resume、南昌旅游→/nanchang、提示词工程文档→/docs、2048 小游戏→/2048、俄罗斯方块→/tetris、贪吃蛇→/snake、打砖块→/breakout、记忆翻牌→/memory、打地鼠→/whack、数字华容道→/puzzle、关灯挑战→/lightsout、连连看→/lianliankan、四连棋→/connect4、推箱子→/sokoban、黑白棋→/reversi、扫雷→/minesweeper、迷宫寻路→/maze、数独→/sudoku、五子棋→/gomoku、接水管→/pipe、数织→/nonogram、跳棋→/checkers、一笔画→/one-stroke、消消乐→/match3、生命游戏→/life-game、汉诺塔→/hanoi-game、钢琴块→/piano-tiles、数回→/slitherlink、井字棋→/tic-tac-toe、西蒙记忆→/simon-says、泡泡龙→/bubble-shooter、见缝插针→/pin-circle、猜数字→/bulls-cows、棍子英雄→/stick-hero、接水果→/fruit-catch、飞行躲避→/sky-dodge、层叠塔→/stack-tower、气球射击→/balloon-pop、Flappy 小鸟→/flappy-bird、节奏大师→/rhythm-tap、投篮→/basketball-shot、跑酷→/endless-runner、弹球打靶→/pinball-target、躲避球→/dodgeball、射箭→/archery、冰壶→/ice-curl、拼图→/jigsaw-puzzle、冲浪→/surfing、叠杯子→/cup-stack、攀岩→/rock-climbing），每条路由唯一（2026-10-22 打砖块替换原"更多"占位卡；2026-10-26 新增记忆翻牌卡；2026-10-30 新增打地鼠卡；2026-11-01 新增数字华容道卡；2026-11-03 新增关灯挑战/连连看/四连棋卡；2026-11-05 新增推箱子卡；2026-11-07 新增黑白棋卡；2026-11-08 新增扫雷卡；2026-11-09 新增迷宫寻路卡；2026-11-10 新增数独卡；2026-11-12 新增五子棋卡；2026-11-13 新增接水管卡；2026-11-17 新增数织卡、跳棋卡；2026-11-18 新增一笔画卡、消消乐卡；2026-11-19 新增生命游戏卡；2026-11-20 新增汉诺塔卡；2026-11-23 新增钢琴块卡；2026-11-27 新增泡泡龙卡；2026-12-01 新增见缝插针卡；2026-12-02 新增猜数字卡；2026-12-03 新增棍子英雄卡；2026-12-04 新增接水果卡；2026-12-06 新增飞行躲避卡；2026-12-07 新增层叠塔卡；2026-12-08 新增气球射击卡；2026-12-09 新增Flappy 小鸟卡；2026-12-10 新增节奏大师卡；2026-12-10 新增投篮卡；2026-12-11 新增跑酷卡；2026-12-12 新增弹球打靶卡；2026-12-13 新增躲避球卡；2026-12-14 新增射箭卡；2026-12-15 新增冰壶卡；2026-12-16 新增拼图卡；2026-12-17 新增冲浪卡；2026-12-19 新增叠杯子卡；2026-12-21 新增攀岩卡）。卡片 `children` 内容区为作品描述 + 原「技术实践」对应卡的技术描述（`.cl-practice` 段落）；`footer` 为 meta + `Link` 跳转（点击计数写入 `home-entry-clicks`，约束卡①）。`data-keywords` 经 `...rest` 透传供 MouseTrail 切换粒子词库（见 3.1.4）。原 `bento-work` 卡片样式（13 个 `.bento-work*` 选择器）与「03 技术实践」独立区块已移除。
-5. **统计条**：100% AI 生成代码 / 0 行人工编码 / 52 个功能模块（`ENTRIES.length` 驱动，无手写数字；进入视口时 800ms 数字滚动动画，reduced-motion 直接显示；2026-11-09 随作品入口增至 19、2026-11-10 随作品入口增至 20、2026-11-12 随作品入口增至 21、2026-11-13 随作品入口增至 22、2026-11-17 随作品入口增至 23、2026-11-17 随作品入口增至 24、2026-11-18 随作品入口增至 25 / 26、2026-11-19 随作品入口增至 27、2026-11-20 随作品入口增至 28、2026-11-23 随作品入口增至 29、2026-11-24 随作品入口增至 30、2026-11-25 随作品入口增至 31、2026-11-26 随作品入口增至 32、2026-11-27 随作品入口增至 33、2026-12-01 随作品入口增至 34、2026-12-02 随作品入口增至 35、2026-12-03 随作品入口增至 36、2026-12-04 随作品入口增至 37、2026-12-06 随作品入口增至 38、2026-12-07 随作品入口增至 39、2026-12-08 随作品入口增至 40、2026-12-09 随作品入口增至 41、2026-12-10 随作品入口增至 42、2026-12-10 随作品入口增至 43、2026-12-11 随作品入口增至 44、2026-12-12 随作品入口增至 45、2026-12-13 随作品入口增至 46、2026-12-14 随作品入口增至 47、2026-12-15 随作品入口增至 48、2026-12-16 随作品入口增至 49、2026-12-17 随作品入口增至 50、2026-12-19 随作品入口增至 51、2026-12-21 随作品入口增至 52）/ 实时天气摘要格（与天气卡片共享 useWeather 状态，四态含 stale 降级：缓存温度 + 「N 分钟前」后缀；点击平滑滚动并聚焦天气卡）/ mailto 联系链接。
+4. **作品入口**（原「精选作品」+「技术实践」两区块合并，路由去重）：53 张由 `CardLayout` 渲染的卡片（飞机大战→/game、番茄时钟→/pomodoro、在线简历→/resume、南昌旅游→/nanchang、提示词工程文档→/docs、2048 小游戏→/2048、俄罗斯方块→/tetris、贪吃蛇→/snake、打砖块→/breakout、记忆翻牌→/memory、打地鼠→/whack、数字华容道→/puzzle、关灯挑战→/lightsout、连连看→/lianliankan、四连棋→/connect4、推箱子→/sokoban、黑白棋→/reversi、扫雷→/minesweeper、迷宫寻路→/maze、数独→/sudoku、五子棋→/gomoku、接水管→/pipe、数织→/nonogram、跳棋→/checkers、一笔画→/one-stroke、消消乐→/match3、生命游戏→/life-game、汉诺塔→/hanoi-game、钢琴块→/piano-tiles、数回→/slitherlink、井字棋→/tic-tac-toe、西蒙记忆→/simon-says、泡泡龙→/bubble-shooter、见缝插针→/pin-circle、猜数字→/bulls-cows、棍子英雄→/stick-hero、接水果→/fruit-catch、飞行躲避→/sky-dodge、层叠塔→/stack-tower、气球射击→/balloon-pop、Flappy 小鸟→/flappy-bird、节奏大师→/rhythm-tap、投篮→/basketball-shot、跑酷→/endless-runner、弹球打靶→/pinball-target、躲避球→/dodgeball、射箭→/archery、冰壶→/ice-curl、拼图→/jigsaw-puzzle、冲浪→/surfing、叠杯子→/cup-stack、攀岩→/rock-climbing、滑板→/skateboard），每条路由唯一（2026-10-22 打砖块替换原"更多"占位卡；2026-10-26 新增记忆翻牌卡；2026-10-30 新增打地鼠卡；2026-11-01 新增数字华容道卡；2026-11-03 新增关灯挑战/连连看/四连棋卡；2026-11-05 新增推箱子卡；2026-11-07 新增黑白棋卡；2026-11-08 新增扫雷卡；2026-11-09 新增迷宫寻路卡；2026-11-10 新增数独卡；2026-11-12 新增五子棋卡；2026-11-13 新增接水管卡；2026-11-17 新增数织卡、跳棋卡；2026-11-18 新增一笔画卡、消消乐卡；2026-11-19 新增生命游戏卡；2026-11-20 新增汉诺塔卡；2026-11-23 新增钢琴块卡；2026-11-27 新增泡泡龙卡；2026-12-01 新增见缝插针卡；2026-12-02 新增猜数字卡；2026-12-03 新增棍子英雄卡；2026-12-04 新增接水果卡；2026-12-06 新增飞行躲避卡；2026-12-07 新增层叠塔卡；2026-12-08 新增气球射击卡；2026-12-09 新增Flappy 小鸟卡；2026-12-10 新增节奏大师卡；2026-12-10 新增投篮卡；2026-12-11 新增跑酷卡；2026-12-12 新增弹球打靶卡；2026-12-13 新增躲避球卡；2026-12-14 新增射箭卡；2026-12-15 新增冰壶卡；2026-12-16 新增拼图卡；2026-12-17 新增冲浪卡；2026-12-19 新增叠杯子卡；2026-12-21 新增攀岩卡；2026-12-22 新增滑板卡）。卡片 `children` 内容区为作品描述 + 原「技术实践」对应卡的技术描述（`.cl-practice` 段落）；`footer` 为 meta + `Link` 跳转（点击计数写入 `home-entry-clicks`，约束卡①）。`data-keywords` 经 `...rest` 透传供 MouseTrail 切换粒子词库（见 3.1.4）。原 `bento-work` 卡片样式（13 个 `.bento-work*` 选择器）与「03 技术实践」独立区块已移除。
+5. **统计条**：100% AI 生成代码 / 0 行人工编码 / 53 个功能模块（`ENTRIES.length` 驱动，无手写数字；进入视口时 800ms 数字滚动动画，reduced-motion 直接显示；2026-11-09 随作品入口增至 19、2026-11-10 随作品入口增至 20、2026-11-12 随作品入口增至 21、2026-11-13 随作品入口增至 22、2026-11-17 随作品入口增至 23、2026-11-17 随作品入口增至 24、2026-11-18 随作品入口增至 25 / 26、2026-11-19 随作品入口增至 27、2026-11-20 随作品入口增至 28、2026-11-23 随作品入口增至 29、2026-11-24 随作品入口增至 30、2026-11-25 随作品入口增至 31、2026-11-26 随作品入口增至 32、2026-11-27 随作品入口增至 33、2026-12-01 随作品入口增至 34、2026-12-02 随作品入口增至 35、2026-12-03 随作品入口增至 36、2026-12-04 随作品入口增至 37、2026-12-06 随作品入口增至 38、2026-12-07 随作品入口增至 39、2026-12-08 随作品入口增至 40、2026-12-09 随作品入口增至 41、2026-12-10 随作品入口增至 42、2026-12-10 随作品入口增至 43、2026-12-11 随作品入口增至 44、2026-12-12 随作品入口增至 45、2026-12-13 随作品入口增至 46、2026-12-14 随作品入口增至 47、2026-12-15 随作品入口增至 48、2026-12-16 随作品入口增至 49、2026-12-17 随作品入口增至 50、2026-12-19 随作品入口增至 51、2026-12-21 随作品入口增至 52、2026-12-22 随作品入口增至 53）/ 实时天气摘要格（与天气卡片共享 useWeather 状态，四态含 stale 降级：缓存温度 + 「N 分钟前」后缀；点击平滑滚动并聚焦天气卡）/ mailto 联系链接。
 - **键盘可达性**：Bento 内全部可交互元素支持 Tab 聚焦 + Enter/Space 激活，统一 `:focus-visible` 紫色焦点环（2px #aa3bff）。
 - **移动端响应式**：断点对齐统一三级体系（≥1024 / 768~1023 / <768 / <480）；Bento 网格 <1024 改 6 列过渡、<768 改单列；`.home-page` <768 padding 降为 24px 16px 48px；`.bento-about`/`.bento-skills` <768 `min-height: auto`；统计条 `.bento-stat-num` <768 24px、<480 统计条改纵向堆叠。
 
@@ -460,7 +463,7 @@ Bento Grid 网格布局，自上而下：
 - **控制**：开始/暂停、重置（回到当前模式满时长）、跳过（跳过专注视为完成一个番茄并推进周期；跳过休息直接回专注）。
 - **完成提示音**：Web Audio API 合成 C5-E5-G5 三连音（无音频文件），AudioContext 模块级单例复用（全程 ≤1 个实例），音频不可用时静默。
 - **进度展示**：SVG 圆环进度（半径 130）+ 中心倒计时 MM:SS + 模式标签；本轮周期完成数圆点（4 个，完成的实心）。
-- **统计**（2026-11-12 修正）：双口径展示——① **最近 24h N 个有效番茄钟**（滚动窗口，`pomodoro-sessions-v1` session 数组，仅 `durSec ≥ 120` 的 session 计入，时长 ≥2min 才算有效番茄钟）；② **累计完成数**（`pomo-completed`，0~99999 封顶）。session 数组同时与五子棋 / 跳棋 / 一笔画 / 消消乐 / 生命游戏 / 汉诺塔 / 猜数字 / 棍子英雄 / 接水果对局联动——时长 ≥120s 的上述对局也会追加 session（`game` 字段区分 gomoku/checkers/one-stroke/match3/life/hanoi/simon-says/bubble-shooter/pin-circle/bulls-cows/stick-hero/fruit-catch/sky-dodge/stack-tower/balloon-pop/flappy-bird/rhythm-tap/basketball-shot/endless-runner/pinball-target/dodgeball/archery/ice-curl/jigsaw-puzzle/surfing/cup-stack/rock-climbing），多来源统一统计口径，session 只保留最近 14 天防 localStorage 配额。`pomo-completed` 值域收敛为 0~99999 整数：读取时非法值回退 0 并清除原值，计数达 99999 封顶不再增长。写入采用脏标记延迟持久化——完成/跳过仅置脏标记，在页面隐藏（visibilitychange）、pagehide/beforeunload、组件卸载时统一写入，运行中每 30 秒兜底写一次；localStorage 不可用时仅内存计数。
+- **统计**（2026-11-12 修正）：双口径展示——① **最近 24h N 个有效番茄钟**（滚动窗口，`pomodoro-sessions-v1` session 数组，仅 `durSec ≥ 120` 的 session 计入，时长 ≥2min 才算有效番茄钟）；② **累计完成数**（`pomo-completed`，0~99999 封顶）。session 数组同时与五子棋 / 跳棋 / 一笔画 / 消消乐 / 生命游戏 / 汉诺塔 / 猜数字 / 棍子英雄 / 接水果对局联动——时长 ≥120s 的上述对局也会追加 session（`game` 字段区分 gomoku/checkers/one-stroke/match3/life/hanoi/simon-says/bubble-shooter/pin-circle/bulls-cows/stick-hero/fruit-catch/sky-dodge/stack-tower/balloon-pop/flappy-bird/rhythm-tap/basketball-shot/endless-runner/pinball-target/dodgeball/archery/ice-curl/jigsaw-puzzle/surfing/cup-stack/rock-climbing/skateboard），多来源统一统计口径，session 只保留最近 14 天防 localStorage 配额。`pomo-completed` 值域收敛为 0~99999 整数：读取时非法值回退 0 并清除原值，计数达 99999 封顶不再增长。写入采用脏标记延迟持久化——完成/跳过仅置脏标记，在页面隐藏（visibilitychange）、pagehide/beforeunload、组件卸载时统一写入，运行中每 30 秒兜底写一次；localStorage 不可用时仅内存计数。
 - **标签页标题**：运行中显示 `MM:SS 模式名 - 番茄钟`，停止时恢复"番茄时钟"。
 - **移动端响应式**：断点对齐统一三级体系；`.pomo-card` <768 `width:100%`、padding 28px 24px；`.pomo-ring` <768 缩至 260px、倒计时字号 48px；<480 `.pomo-ring` 240px、字号 44px。
 
@@ -2032,6 +2035,42 @@ Bento Grid 网格布局，自上而下：
 - `npm run audit:mobile -- --url http://localhost:5199/#/rock-climbing`：九档（320/360/375/414/480/600/768/820/1024）0 违规（横向溢出 / 越界 / 字号 / 触控热区全通过）。
 - 交互验证：本页为纯 DOM 实现，`smoke:game` 的 canvas 挂载断言不适用，改用 headless Chrome 直连走查——开始游戏后渲染 45 个格子（9 行 × 5 列）、连续点击可落脚格把高度从 0 攀升到 6、点击撤销后撤销余量 3→2 且高度保持 6、暂停与继续正常、无 console 报错。
 
+### 3.55 滑板（/skateboard，2026-12-22 新增，第 49 款）
+
+#### 3.55.1 架构
+
+- 页面壳 `src/pages/Skateboard.jsx` + `Skateboard.css`，引擎 `src/game/SkateEngine.js`；引擎纯逻辑、无定时器，状态机 `idle → playing ⇄ paused → over`。
+- 主循环：页面单 rAF 驱动 `engine.tick(dt)`，内部以 ≤1/120s 子步推进「重力与跳跃 → 横移与地面滚动 → 按距离生成物件 → 碰撞/沟壑判定 → 剩余时间扣减」，并逐帧重绘滑道；非 playing 屏停止 rAF，恢复时 `lastTs` 归零避免跳帧。
+- 输入：← → / A D 通过 `engine.setMove(dir)` 连续横移；指针 `pointermove` 直接定位（`setPlayerX`）；空格按住 `chargeStart`、松开 `chargeRelease` 起跳；↑ / 翻板按钮 `spin()`；Esc 暂停、R 重开。
+- 持久化键：`game-skateboard-save-v1`（进度）、`game-skateboard-best-v1`（分档最佳）、`game-skateboard-stats-v1`（累计埋点）。
+- 自动暂停：`visibilitychange(hidden)` + `window blur` 双路去重，仅 playing 触发一次，回前台需手动继续。
+- 一言寄语：结束时拉取 `v1.hitokoto.cn`（6s AbortController），失败降级本地语录池，不阻塞结算。
+
+#### 3.55.2 玩法规则
+
+- 目标：滑道持续左移（逻辑尺寸 480×270，地面 y=208），横向走位躲避路障、蓄力起跳跨越沟壑；限时结束或生命耗尽即结算。
+- 蓄力跳：按住蓄力，`0.7s` 充满；初速 `-(420 + 300 × 蓄力量)`，重力 1500，满蓄力最高约 173px、滞空约 0.96s；空中不能再次蓄力（无二段跳）。
+- 翻板特技：空中每次按 ↑ 旋转 +180°（上限 720°）；落地时角度为 360 的整倍数且 ≥360 → 特技成功，圈数 = 角度/360，得分 `200 × 圈数 × 连击倍率`，连击 +1（上限 5）；角度为 180/540 等非整圈 → 摔倒掉命、连击清零。
+- 赛道物件：路障（撞到掉命、连击清零、1.2s 无敌帧）、沟壑（触地时落在区间内立即结束）、金币（+50 分并移除）；按 `gapEvery / hurdleEvery / coinEvery` 里程生成，物件间距 ≥120px、同时在场 ≤30。
+- 难度：简单 45s / 3 命 / 速度 240→420 / 沟壑 70~95px；普通 55s / 3 命 / 280→480 / 80~110px；困难 65s / 2 命 / 330→560 / 90~120px。
+- 计分：特技分 + 金币分 + `floor(距离/50)`；生命归零（reason='wrecked'）、掉沟（reason='fall'）或超时（reason='timeup'）时结算。
+- 结算：展示得分、距离、特技次数、翻板圈数、金币、最高连击与用时；对局 ≥120s 才写番茄钟（本作限时 ≤65s，实际不触发），逻辑沿用统一实现。
+- 回退：实时物理不支持逐帧撤销，提供「暂停后继续（保留全部进度）」「重开 (R) 回本档开局」「返回菜单回开始屏」三级回退入口。
+
+#### 3.55.3 约束卡
+
+- 移动端优先：容器 `max-width:520px`、画布 `max-width:480px` + `aspect-ratio:16/9` 百分比自适应；普通按钮 ≥44px、遮罩按钮 ≥44px、最小字号 0.75rem；画布 `touch-action:none` 防页面滚动，横向拖动走位；320px 视口 HUD 转 3 列、无横向溢出（audit:mobile 九档 0 违规实证）。
+- 三态设计：路由懒加载兜底「加载中…」；无存档 / 无最佳记录为空态；Canvas 2D 不可用与坏档为错误态并静默降级。
+- 频率控制：物理按 dt 与 ≤1/120s 子步推进（单帧上限 100ms），不随帧率变化；蓄力/起跳/翻板均为离散事件；存档 2s 周期 + 暂停 / 结束 / pagehide 落盘；埋点脏标记 + 1s 防抖 + pagehide 冲刷。
+- 与基线联动：1.4 路由 `/skateboard`、3.1 首页卡与统计条（`ENTRIES.length` 驱动）、3.5 registry 登记、3.55 小节、第 4 节 3 个存储键、番茄钟 `game` 取值补充 `skateboard`。
+
+#### 3.55.4 验证
+
+- 引擎单测：`node --test src/game/SkateEngine.test.js`，19/19 通过（覆盖初始态、start 重置、tick 推进与单帧上限、蓄力增长与封顶、起跳与落地、整圈特技结算、非整圈摔倒、地面/空中输入互斥、路障碰撞与无敌帧去重、金币收集、掉沟结束、生命归零、超时、暂停冻结、快照恢复、难度不符拒绝、坏档校验、横向夹紧）。
+- `npm run verify`：全量单测 672/672、页面冒烟 55/55（含 `/skateboard`）、Skateboard 独立分包、lint 0 error 且无新增 warning。
+- `npm run audit:mobile -- --url http://localhost:5199/#/skateboard`：九档（320/360/375/414/480/600/768/820/1024）0 违规（横向溢出 / 越界 / 字号 / 触控热区全通过）。
+- 交互冒烟：`smoke:game --route /skateboard --start-text 开始游戏 --track-color f43f5e --track-band 0.66,0.88`，7/7 通过（开始按钮、画布绘制、主循环持续变化、滑板质心 0.20 → 0.80 跟随、拖动后仍运行、无 console.error）。
+
 ## 4. 数据与存储一览
 
 | 键 / 来源 | 位置 | 用途 |
@@ -2092,7 +2131,7 @@ Bento Grid 网格布局，自上而下：
 | `game-sudoku-quote-v1` | localStorage | 数独通关寄语当日缓存 `{ v:1, date, text, source, fallback }`；按日失效，序列化 >200 字符不写 |
 | `game-gomoku-best-v1` | localStorage | 五子棋分档最佳 `{ easy:{moves,timeSec,date}, normal:{...}, hard:{...} }`；单人 AI 仅胜局入榜，双人黑/白胜均入；更少落子优先（落子相同用时更少优先），损坏回退空对象 |
 | `game-gomoku-stats-v1` | localStorage | 五子棋累计埋点 `{ v:1, plays, wins, losses, draws, moves, aiTimeouts, timeByDifficulty, winsByDifficulty, lossesByDifficulty, updatedAt }`；脏标记 + 1s 防抖 + pagehide 落盘，0~99999 封顶 |
-| `pomodoro-sessions-v1` | localStorage | 番茄钟 session 数组 `[{startTs,endTs,durSec,game,win,level?,mode?}]`；番茄钟专注完成 + 跳过、五子棋 / 跳棋 / 一笔画 / 消消乐 / 生命游戏 / 汉诺塔 / 钢琴块 / 数回 / 井字棋 / 西蒙记忆 / 猜数字 / 棍子英雄 / 接水果 / 飞行躲避 / 层叠塔 / 气球射击 / Flappy 小鸟 / 节奏大师 / 投篮 / 跑酷 / 弹球打靶 / 躲避球 / 射箭 / 冰壶 / 拼图 / 冲浪 / 叠杯子 / 攀岩对局结束（≥120s，`game` 字段区分 gomoku/checkers/one-stroke/match3/life/hanoi/piano-tiles/slitherlink/tic-tac-toe/simon-says/bubble-shooter/pin-circle/bulls-cows/stick-hero/fruit-catch/sky-dodge/stack-tower/balloon-pop/flappy-bird/rhythm-tap/basketball-shot/endless-runner/pinball-target/dodgeball/archery/ice-curl/jigsaw-puzzle/surfing/cup-stack/rock-climbing）均追加；仅保留最近 14 天；番茄钟统计条滚动窗口按 endTs 过滤最近 24h + durSec ≥ 120 计有效数 |
+| `pomodoro-sessions-v1` | localStorage | 番茄钟 session 数组 `[{startTs,endTs,durSec,game,win,level?,mode?}]`；番茄钟专注完成 + 跳过、五子棋 / 跳棋 / 一笔画 / 消消乐 / 生命游戏 / 汉诺塔 / 钢琴块 / 数回 / 井字棋 / 西蒙记忆 / 猜数字 / 棍子英雄 / 接水果 / 飞行躲避 / 层叠塔 / 气球射击 / Flappy 小鸟 / 节奏大师 / 投篮 / 跑酷 / 弹球打靶 / 躲避球 / 射箭 / 冰壶 / 拼图 / 冲浪 / 叠杯子 / 攀岩 / 滑板对局结束（≥120s，`game` 字段区分 gomoku/checkers/one-stroke/match3/life/hanoi/piano-tiles/slitherlink/tic-tac-toe/simon-says/bubble-shooter/pin-circle/bulls-cows/stick-hero/fruit-catch/sky-dodge/stack-tower/balloon-pop/flappy-bird/rhythm-tap/basketball-shot/endless-runner/pinball-target/dodgeball/archery/ice-curl/jigsaw-puzzle/surfing/cup-stack/rock-climbing/skateboard）均追加；仅保留最近 14 天；番茄钟统计条滚动窗口按 endTs 过滤最近 24h + durSec ≥ 120 计有效数 |
 | `weather-geo-denied-tip` | sessionStorage | 定位拒绝提示的会话标记（自动提示每会话最多 1 次） |
 | `weather-last-ok` | localStorage | 天气上次成功快照 `{ current, daily, place, ts }`；单条覆盖写，序列化 >500KB 放弃写入，配额满清空后降级内存；7 天 TTL 自动清理 |
 | `weather-auto-backoff` | localStorage | 天气连续失败退避记录 `{ failCount, nextAt }`；成功清零，7 天 TTL 自动清理 |
@@ -2174,6 +2213,9 @@ Bento Grid 网格布局，自上而下：
 | `game-rock-climbing-best-v1` | localStorage | 攀岩分档最佳 `{ easy:{score,height,maxHeight,date}, normal:{...}, hard:{...} }`；仅更高分覆盖，损坏回退空记录 `EMPTY_BEST` |
 | `game-rock-climbing-save-v1` | localStorage | 攀岩未完成对局 `{ v:1, difficulty, grid:number[][], player:{row,col}, maxRow, lives, timeLeft, elapsed, undosLeft, undos, slips, climbs, history:[{row,col}], ts }`；网格按行存 0 空缺 / 1 稳固 / 2 松动；≤4096 字符、24h TTL、发生攀升才写、2s 周期 / 暂停 / pagehide 落盘、结束 / 重开 / 放弃即删、坏档自动清理 |
 | `game-rock-climbing-stats-v1` | localStorage | 攀岩累计埋点 `{ plays, gamesOver, bestScore, climbs, summits, updatedAt }`；脏标记 + 1s 防抖 + pagehide 落盘，损坏回退 `EMPTY_STATS` |
+| `game-skateboard-best-v1` | localStorage | 滑板分档最佳 `{ easy:{score,distance,tricks,date}, normal:{...}, hard:{...} }`；仅更高分覆盖，损坏回退空记录 `EMPTY_BEST` |
+| `game-skateboard-save-v1` | localStorage | 滑板未完成对局 `{ v:1, difficulty, score, lives, combo, maxCombo, flips, tricks, coins, distance, elapsed, timeLeft, playerX, playerY, vy, onGround, charge, charging, spinAngle, invuln, obstacles:number[][], nextId, lastGapAt, lastHurdleAt, lastCoinAt, ts }`；物件按 `[kind,x,y,w,h]` 压缩（0 路障 / 1 沟壑 / 2 金币）；≤4096 字符、24h TTL、距离>0 才写、2s 周期 / 暂停 / pagehide 落盘、结束 / 重开 / 放弃即删、坏档自动清理 |
+| `game-skateboard-stats-v1` | localStorage | 滑板累计埋点 `{ plays, gamesOver, bestScore, distance, tricks, coins, updatedAt }`；脏标记 + 1s 防抖 + pagehide 落盘，损坏回退 `EMPTY_STATS` |
 
 ## 5. 已知不一致点（对比需求文档时需注意）
 
