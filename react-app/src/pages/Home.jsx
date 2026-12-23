@@ -546,6 +546,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-22', '3 min'], link: '开始滑板' },
   },
+  {
+    title: '走钢丝',
+    to: '/tightrope',
+    keywords: ['Tightrope', '走钢丝', '平衡', '重心', '撤销'],
+    techTags: ['Canvas2D', 'React Hooks', 'Balance'],
+    desc: 'Tightrope 走钢丝：风力持续推偏重心，左右压杆修正并在稳定时按节奏迈步，掉落即结束',
+    dataKeywords: 'Tightrope 走钢丝 平衡 重心 风力 迈步 撤销',
+    span: '3',
+    footer: { meta: ['2026-12-23', '3 min'], link: '开始走钢丝' },
+  },
 ]
 
 const PIPELINE = [

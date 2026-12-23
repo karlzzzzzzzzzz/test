@@ -45,6 +45,7 @@ import surfing from './surfing.md?raw'
 import cupStack from './cup-stack.md?raw'
 import rockClimbing from './rock-climbing.md?raw'
 import skateboard from './skateboard.md?raw'
+import tightrope from './tightrope.md?raw'
 
 export const docs = [
   {
@@ -496,6 +497,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Action'],
     readTime: '约 9 分钟',
     content: skateboard,
+  },
+  {
+    slug: 'tightrope',
+    title: '走钢丝（Tightrope）需求文档',
+    summary:
+      '第 50 款小游戏的需求文档：重心平衡被抽象成 [-1,1] 区间，风力持续推偏并带正反馈失衡，玩家左右压杆修正，在重心稳定时按节奏迈步前进，到达目标步数完成全程。含三档难度、0.35s 迈步节流、有限次数撤销、掉落即结束、双路自动暂停、24h 进度存档、分档最佳记录、一言寄语降级与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Balance'],
+    readTime: '约 9 分钟',
+    content: tightrope,
   },
 ]
 
