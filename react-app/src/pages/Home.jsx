@@ -556,6 +556,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-23', '3 min'], link: '开始走钢丝' },
   },
+  {
+    title: '冰球',
+    to: '/ice-hockey',
+    keywords: ['IceHockey', '冰球', '推射', '反弹', '守门员'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Ice Hockey 冰球：拖动球杆推射冰球，借四壁反弹突破守门员封堵，连击加成与失球上限',
+    dataKeywords: 'IceHockey 冰球 推射 反弹 守门员 连击 失球',
+    span: '3',
+    footer: { meta: ['2026-12-24', '3 min'], link: '开始比赛' },
+  },
 ]
 
 const PIPELINE = [

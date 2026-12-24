@@ -46,6 +46,7 @@ import cupStack from './cup-stack.md?raw'
 import rockClimbing from './rock-climbing.md?raw'
 import skateboard from './skateboard.md?raw'
 import tightrope from './tightrope.md?raw'
+import iceHockey from './ice-hockey.md?raw'
 
 export const docs = [
   {
@@ -507,6 +508,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Balance'],
     readTime: '约 9 分钟',
     content: tightrope,
+  },
+  {
+    slug: 'ice-hockey',
+    title: '冰球（Ice Hockey）需求文档',
+    summary:
+      '第 51 款小游戏的需求文档：玩家在左半场推射冰球，冰球撞四壁弹性反射，右侧守门员按难度动态封堵球门口。含三档难度、进球连击加成与失球扣分、限时与目标球数双结束条件、扑救/推射埋点、双路自动暂停、24h 进度存档、分档最佳记录、一言寄语降级与番茄钟联动。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: iceHockey,
   },
 ]
 
