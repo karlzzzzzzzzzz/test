@@ -47,6 +47,7 @@ import rockClimbing from './rock-climbing.md?raw'
 import skateboard from './skateboard.md?raw'
 import tightrope from './tightrope.md?raw'
 import iceHockey from './ice-hockey.md?raw'
+import diving from './diving.md?raw'
 
 export const docs = [
   {
@@ -518,6 +519,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: iceHockey,
+  },
+  {
+    slug: 'diving',
+    title: '潜水（Diving）需求文档',
+    summary:
+      '第 52 款小游戏的需求文档：潜水员持续下潜，岩石、珍珠与气泡从下方迎面升起。含三档难度、随深度递增的速度与耗氧、珍珠连击加成、岩石扣氧与无敌帧、气泡补氧、氧气耗尽与抵达目标深度双结束条件、完整埋点、双路自动暂停、24h 进度存档、分档最佳记录与一言寄语降级。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Arcade'],
+    readTime: '约 9 分钟',
+    content: diving,
   },
 ]
 

@@ -566,6 +566,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-24', '3 min'], link: '开始比赛' },
   },
+  {
+    title: '潜水',
+    to: '/diving',
+    keywords: ['Diving', '潜水', '氧气', '珍珠', '下潜'],
+    techTags: ['Canvas2D', 'React Hooks', 'Arcade'],
+    desc: 'Diving 潜水：纵向下潜避开岩石，收集珍珠连击加分、气泡补氧，氧气耗尽或抵达目标深度结束',
+    dataKeywords: 'Diving 潜水 氧气 珍珠 气泡 岩石 下潜',
+    span: '3',
+    footer: { meta: ['2026-12-26', '3 min'], link: '开始下潜' },
+  },
 ]
 
 const PIPELINE = [

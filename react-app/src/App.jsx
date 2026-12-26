@@ -106,6 +106,8 @@ const Skateboard = lazy(() => import('./pages/Skateboard'))
 const Tightrope = lazy(() => import('./pages/Tightrope'))
 // 冰球（Canvas 2D 推射反弹 + 守门员扑救），按需加载（独立分包）
 const IceHockey = lazy(() => import('./pages/IceHockey'))
+// 潜水（Canvas 2D 纵向下潜 + 氧气管理 + 障碍规避），按需加载（独立分包）
+const Diving = lazy(() => import('./pages/Diving'))
 // 南昌旅游介绍页（图文静态页 + 图集灯箱），按需加载
 const Nanchang = lazy(() => import('./pages/Nanchang'))
 // 文档页依赖 marked 解析 markdown，按需加载
@@ -528,6 +530,14 @@ function App() {
           element={
             <Suspense fallback={pageLoading}>
               <IceHockey />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/diving"
+          element={
+            <Suspense fallback={pageLoading}>
+              <Diving />
             </Suspense>
           }
         />
