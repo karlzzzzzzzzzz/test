@@ -48,6 +48,7 @@ import skateboard from './skateboard.md?raw'
 import tightrope from './tightrope.md?raw'
 import iceHockey from './ice-hockey.md?raw'
 import diving from './diving.md?raw'
+import fencing from './fencing.md?raw'
 
 export const docs = [
   {
@@ -529,6 +530,16 @@ export const docs = [
     tags: ['Game', 'PRD', 'Arcade'],
     readTime: '约 9 分钟',
     content: diving,
+  },
+  {
+    slug: 'fencing',
+    title: '击剑（Fencing）需求文档',
+    summary:
+      '第 53 款小游戏的需求文档：读招—反制心智博弈。对手起手分直刺/重刺/假动作，分别对应格挡/后撤/突刺；读招窗口内反制成功得分，读招越快速度加成越高。含三档难度、三局两胜赛制、连击与奖励分、完整埋点、双路自动暂停、24h 进度存档、分档最佳记录与一言寄语降级。',
+    date: '2026-12',
+    tags: ['Game', 'PRD', 'Reaction'],
+    readTime: '约 9 分钟',
+    content: fencing,
   },
 ]
 

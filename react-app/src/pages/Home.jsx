@@ -576,6 +576,16 @@ const ENTRIES = [
     span: '3',
     footer: { meta: ['2026-12-26', '3 min'], link: '开始下潜' },
   },
+  {
+    title: '击剑',
+    to: '/fencing',
+    keywords: ['Fencing', '击剑', '读招', '反制', '三局两胜'],
+    techTags: ['Canvas2D', 'React Hooks', 'Reaction'],
+    desc: 'Fencing 击剑：读对手起手，在窗口内选格挡/后撤/突刺反制，三局两胜，读招越快加成越高',
+    dataKeywords: 'Fencing 击剑 读招 反制 格挡 后撤 突刺',
+    span: '3',
+    footer: { meta: ['2026-12-28', '3 min'], link: '开始比赛' },
+  },
 ]
 
 const PIPELINE = [
